@@ -3464,12 +3464,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/invokable/feedable-core.git",
-                "reference": "cdc6d4cf1948855a26db438a25ed61a92903a912"
+                "reference": "4e008ff615294f634c51a2572569dac2a5099f33"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/invokable/feedable-core/zipball/cdc6d4cf1948855a26db438a25ed61a92903a912",
-                "reference": "cdc6d4cf1948855a26db438a25ed61a92903a912",
+                "url": "https://api.github.com/repos/invokable/feedable-core/zipball/4e008ff615294f634c51a2572569dac2a5099f33",
+                "reference": "4e008ff615294f634c51a2572569dac2a5099f33",
                 "shasum": ""
             },
             "require": {
@@ -3532,8 +3532,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-29T11:31:03+00:00",
-            "published-time": "2026-11-29T11:31:10+00:00"
+            "time": "2026-11-29T11:43:52+00:00",
+            "published-time": "2026-11-29T11:43:58+00:00"
         },
         {
             "name": "revolution/salvager",
